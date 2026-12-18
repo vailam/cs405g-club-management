@@ -80,8 +80,10 @@ The sample SQL inserts three clubs, three faculty members, five students, three 
 
 ## Team contributions
 
-- **Owen Overman** — Designed the relational schema and implemented the SQL database, including normalization, keys, integrity constraints, scheduling triggers, sample data, and queries. Also debugged and revised the Python application, integrated it with the database, tested the system, and coordinated final integration and presentation preparation.
-- **Ben Stumpf** — Python application and graphical user interface development.
+- **Owen Overman** — Designed and normalized the relational database schema and implemented the SQL database, including integrity constraints, scheduling triggers, sample data, and queries. Debugged and revised the Python application, integrated the system, conducted testing, and coordinated final project development and presentation preparation.
+
+- **Ben Stumpf** — Developed the Python desktop application using Tkinter, translating the relational database into an interactive graphical interface. Contributed to interface design, menu navigation, user input forms, database interactions, and application functionality for managing clubs, student memberships, faculty advisors, and activity scheduling. Helped test and troubleshoot the application.
+
 - **Aiden Archer** — Contributed to Python application development and the group project.
 
 This is an academic project and is not intended as a production student information system. The scheduling logic checks club and classroom conflicts, not individual student or faculty scheduling conflicts.
